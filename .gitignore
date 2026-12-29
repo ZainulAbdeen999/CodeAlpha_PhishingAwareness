@@ -1,0 +1,13 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node (no dependencies, but keep stray installs out)
+node_modules/
+npm-debug.log*
+
+# Temp artefacts from e2e runs
+*.tmp
+.chrome-profile/

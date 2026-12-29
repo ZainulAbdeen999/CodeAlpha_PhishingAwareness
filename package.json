@@ -1,0 +1,12 @@
+{
+  "name": "codealpha-phishing-awareness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CodeAlpha Cyber Security Task 2 — interactive phishing awareness training module",
+  "scripts": {
+    "start": "python -m http.server 4173 --bind 127.0.0.1",
+    "test": "node --test tests/",
+    "e2e": "node tests/e2e_cdp.mjs"
+  }
+}
